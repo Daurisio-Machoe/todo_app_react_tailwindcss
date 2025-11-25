@@ -1,0 +1,25 @@
+.deleted {
+  animation: deleteContent .3s ease;
+}
+
+@layer utilities {
+  .isDone::after {
+    content: '✓';
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    color: white; 
+  }
+
+  /* @Kayframes */
+  @keyframes deleteContent {
+    0% {
+      transform: rotateX(0);
+    }
+  
+    100% {
+      transform: rotateX(-90deg);
+    }
+  }
+}
+
