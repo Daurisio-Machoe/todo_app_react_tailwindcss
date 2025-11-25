@@ -8,4 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  Base: "/todo_app_react_tailwindcss"
 })
